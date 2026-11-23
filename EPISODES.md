@@ -53,3 +53,27 @@
 - Storyline: Closing the day's progression with a calming fold to lock in the mobility gains; the ones who stayed through the form checks finish with her.
 - Video: ep54_seated_forward_fold.mp4
 - Scheduled: 8:00 PM PST
+
+### Episode 55 - Pigeon Pose Hip Opener (2026-11-23)
+- Caption: Your hips are tighter than you think. Watch this.
+- Storyline: After the weekend gap, Angel returns. Only the form-checkers who stayed get the deeper external rotation work. She shows how to open without collapsing the knee or forcing the range.
+- Video: ep55_pigeon_hip_opener.mp4
+- Scheduled: 11:00 AM PST
+
+### Episode 56 - Standing Figure Four (2026-11-23)
+- Caption: Stop forcing it. Open the hips like this.
+- Storyline: Taking the open hip into a balancing standing variation. She watches who can keep the pelvis level and the standing leg strong while the other opens.
+- Video: ep56_standing_figure_four.mp4
+- Scheduled: 2:00 PM PST
+
+### Episode 57 - Twisted Low Lunge (2026-11-23)
+- Caption: Form check. If you feel this, you’re doing it right.
+- Storyline: Adding a gentle twist to the open hip position. The consistent ones feel the full length through the side body and stay with the breath.
+- Video: ep57_twisted_low_lunge.mp4
+- Scheduled: 5:00 PM PST
+
+### Episode 58 - Supported Bridge Restore (2026-11-23)
+- Caption: This is why people keep rewatching.
+- Storyline: Closing the day with a restorative hold to integrate everything. Only the ones who stayed through every form check remain as she softens the intensity and lets the work settle.
+- Video: ep58_supported_bridge_restore.mp4
+- Scheduled: 8:00 PM PST
