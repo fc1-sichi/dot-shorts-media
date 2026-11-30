@@ -77,3 +77,27 @@
 - Storyline: Closing the day with a restorative hold to integrate everything. Only the ones who stayed through every form check remain as she softens the intensity and lets the work settle.
 - Video: ep58_supported_bridge_restore.mp4
 - Scheduled: 8:00 PM PST
+
+### Episode 59 - Deep Squat Form Check (2026-11-30)
+- Caption: Your hips are tighter than you think. Watch this.
+- Storyline: Days after the restorative bridge, Angel tests the accumulated hip mobility in a deep squat. She coaches the consistent form-checkers to keep heels grounded and chest lifted without forcing depth.
+- Video: ep59_deep_squat_formfix.mp4
+- Scheduled: 11:00 AM PST
+
+### Episode 60 - Hip Thrust Form Fix (2026-11-30)
+- Caption: Form check. If you feel this, you’re doing it right.
+- Storyline: Building on the open hips from the squat, Angel moves to hip thrust to activate the glutes. She shows who can drive without arching the lower back, keeping the form from previous sessions.
+- Video: ep58_hip_thrust_formfix.mp4
+- Scheduled: 2:00 PM PST
+
+### Episode 61 - Romanian Deadlift Form Check (2026-11-30)
+- Caption: Stop forcing it. Open the hips like this.
+- Storyline: Transitioning to the hinge pattern. Angel corrects the common round-back error, noting the form-checkers who maintain a flat back and feel the hamstring stretch properly.
+- Video: ep60_romanian_deadlift_formfix.mp4
+- Scheduled: 5:00 PM PST
+
+### Episode 62 - Bulgarian Split Squat Form Fix (2026-11-30)
+- Caption: Eyes on the form. That’s the point.
+- Storyline: Closing the day's progression with single-leg stability. Angel watches who keeps the torso upright and controls the descent, integrating all the previous mobility and strength work.
+- Video: ep61_bulgarian_split_squat_formfix.mp4
+- Scheduled: 8:00 PM PST
