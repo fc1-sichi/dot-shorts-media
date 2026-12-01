@@ -101,3 +101,27 @@
 - Storyline: Closing the day's progression with single-leg stability. Angel watches who keeps the torso upright and controls the descent, integrating all the previous mobility and strength work.
 - Video: ep61_bulgarian_split_squat_formfix.mp4
 - Scheduled: 8:00 PM PST
+
+### Episode 63 - Lateral Lunge Form Check (2026-12-01)
+- Caption: Stop forcing it. Open the hips like this.
+- Storyline: The day after the Bulgarian work, Angel brings the form-checkers into the lateral plane. She coaches the ones who stayed to keep the hips square and drive through the heel without collapsing the knee.
+- Video: ep63_lateral_lunge.mp4
+- Scheduled: 11:00 AM PST
+
+### Episode 64 - Single Leg RDL Form Fix (2026-12-01)
+- Caption: Form check. If you feel this, you’re doing it right.
+- Storyline: Building balance and posterior chain from the previous single-leg stability. Only the consistent form-checkers can hinge without rotating the pelvis or rounding the back.
+- Video: ep64_single_leg_rdl.mp4
+- Scheduled: 2:00 PM PST
+
+### Episode 65 - Deep Sumo Squat Form Check (2026-12-01)
+- Caption: Your hips are tighter than you think. Watch this.
+- Storyline: Testing the accumulated mobility in a wider stance. Angel watches who can keep heels grounded and chest lifted as they sink, integrating the lateral and hinge work.
+- Video: ep65_sumo_squat.mp4
+- Scheduled: 5:00 PM PST
+
+### Episode 66 - Standing Figure Four Form Check (2026-12-01)
+- Caption: Eyes on the form. That’s the point.
+- Storyline: Closing the day with a balancing hip opener. The ones who stayed through every form check keep the pelvis level and the standing leg strong while the other opens without forcing.
+- Video: ep66_figure_four.mp4
+- Scheduled: 8:00 PM PST
