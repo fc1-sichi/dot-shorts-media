@@ -125,3 +125,27 @@
 - Storyline: Closing the day with a balancing hip opener. The ones who stayed through every form check keep the pelvis level and the standing leg strong while the other opens without forcing.
 - Video: ep66_figure_four.mp4
 - Scheduled: 8:00 PM PST
+
+### Episode 67 - Deep Hip Opener Lunge (2026-12-02)
+- Caption: Your hips are tighter than you think. Watch this.
+- Storyline: New day. Angel returns to the deep lunge. The form-checkers who showed up again get the reminder that forced range is just ego. She opens without collapsing.
+- Video: ep67_deep_hip_opener.mp4
+- Scheduled: 11:00 AM PST
+
+### Episode 68 - Warrior II Form Check (2026-12-02)
+- Caption: Eyes on the form. That’s the point.
+- Storyline: From the open hips into standing strength. Only those who stayed for the lunge keep the alignment when she shifts into Warrior II. The ones scrolling past miss the cue.
+- Video: ep68_warrior_ii.mp4
+- Scheduled: 2:00 PM PST
+
+### Episode 69 - Glute Bridge Hold (2026-12-02)
+- Caption: Form check. If you feel this, you’re doing it right.
+- Storyline: Posterior chain after the standing work. She watches who can drive the hips up without arching the low back. The consistent ones feel it where it counts.
+- Video: ep69_glute_bridge.mp4
+- Scheduled: 5:00 PM PST
+
+### Episode 70 - Seated Forward Fold (2026-12-02)
+- Caption: Most people quit this stretch. Don’t.
+- Storyline: Closing the progression. The ones who stayed through every check finish the fold with her. Everyone else already scrolled.
+- Video: ep70_seated_forward_fold.mp4
+- Scheduled: 8:00 PM PST
